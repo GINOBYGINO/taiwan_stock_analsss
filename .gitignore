@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 環境變數（含 API 憑證，勿提交）
+.env
+
+# 本地數據快取（可透過腳本重新下載）
+data/*
+!data/.gitkeep
+
+# 訓練好的 ML 模型（可透過 train_ml_model.py 重新產生）
+models/*
+!models/.gitkeep
+
+# 回測與 ML 產出報表（可重新執行腳本產生）
+results/*
+!results/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
